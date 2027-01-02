@@ -1,6 +1,6 @@
 # Gioco Zombi (titolo provvisorio)
 
-**[Scarica il gioco per Windows](https://github.com/ekkma8705-sys/gioco-zombi/raw/main/gioco-zombi-v0.76-windows.zip)** (versione 0.76)
+**[Scarica il gioco per Windows](https://github.com/ekkma8705-sys/gioco-zombi/raw/main/gioco-zombi-v0.77-windows.zip)** (versione 0.77)
 
 1. Estrai lo zip in una cartella tua, per esempio sul Desktop.
 2. Apri `GiocoZombi.exe`.
